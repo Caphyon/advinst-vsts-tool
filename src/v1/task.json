@@ -7,7 +7,7 @@
   "version": {
     "Major": 1,
     "Minor": 2,
-    "Patch": 9
+    "Patch": 10
   },
   "category": "Tool",
   "runsOn": [
@@ -50,10 +50,12 @@
     "Node20": {
       "target": "main.js"
     },
-     "Node20_1": {
+    "Node20_1": {
+      "target": "main.js"
+    },
+    "Node24": {
       "target": "main.js"
     }
-
   },
   "postjobexecution": {
     "Node16": {
@@ -63,6 +65,9 @@
       "target": "post.js"
     },
     "Node20_1": {
+      "target": "post.js"
+    },
+    "Node24": {
       "target": "post.js"
     }
   },

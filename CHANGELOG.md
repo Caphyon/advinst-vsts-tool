@@ -102,3 +102,7 @@ Bugs:
 
 Bugs:
 * Changed updates INI download url. This fixes a problem on some machines which marked the ini file as malicious.
+
+### Advanced Installer Tool Installer 1.2.10 / 2.0.4
+
+* Added the Node 24 execution handler to avoid the Node 20 end-of-life pipeline warning. Agents older than 4.265.1 continue to use Node 20 or Node 16.
